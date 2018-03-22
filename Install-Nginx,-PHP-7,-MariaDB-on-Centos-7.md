@@ -35,3 +35,23 @@ yum install php72w-fpm
 yum install php72w-devel php72w-pear
 yum install php72w-pecl-apcu php72w-opcache
 ```
+
+**# configure**
+`nano /etc/php.ini`
+
+find `cgi.fix_pathinfo=1` replace to `cgi.fix_pathinfo=0`
+
+`nano /etc/php-fpm.d/www.conf`
+
+find and replace : 
+```
+listen = /var/run/php-fpm/php-fpm.sock
+```
+```
+listen.owner = nobody
+listen.group = nobody
+```
+```
+user = nginx
+group = nginx
+```
