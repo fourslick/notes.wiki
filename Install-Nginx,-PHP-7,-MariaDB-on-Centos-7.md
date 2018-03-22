@@ -63,7 +63,7 @@ systemctl start php-fpm
 systemctl enable php-fpm
 ```
 
-nano /etc/nginx/nginx.conf
+`nano /etc/nginx/nginx.conf`
 
 ```
 user nginx;
@@ -100,7 +100,7 @@ http {
     include /etc/nginx/conf.d/*.conf;
 ```
 
-nano /etc/nginx/conf.d/default
+`nano /etc/nginx/conf.d/default`
 
 ```
 server {
