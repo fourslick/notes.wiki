@@ -60,6 +60,7 @@ group = nginx
 # PHP-FPM
 
 ```
+chown nginx:nginx /var/run/php-fpm/php-fpm.sock
 systemctl start php-fpm
 systemctl enable php-fpm
 ```
