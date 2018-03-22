@@ -25,7 +25,10 @@ yum install php72w`
 php -v
 ```
 ```
-yum install php72w-xml php72w-soap php72w-xmlrpc php72w-mbstring php72w-json php72w-gd php72w-mcrypt php72w-mysql`
+yum install php72w-xml php72w-soap php72w-xmlrpc php72w-mbstring php72w-json 
+yum install php72w-gd 
+yum install php72w-mcrypt 
+yum install php72w-mysql`
 yum install php72w-intl php72w-tidy
 yum install php72w-pecl-redis
 yum install php72w-fpm
