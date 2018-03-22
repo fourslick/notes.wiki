@@ -11,4 +11,13 @@ systemctl enable nginx
 
 
 # MariaDB
+yum install mariadb
+
+systemctl start mariadb
+
+systemctl enable mariadb
+
+mysqladmin -u root -p password 'yourpassword'
+
 # PHP 7
+
