@@ -1,30 +1,27 @@
-yum update
+`yum update`
 
-yum install epel-release
+`yum install epel-release`
 
 # Nginx
-yum install nginx
+`yum install nginx`
 
-systemctl start nginx
+`systemctl start nginx`
 
-systemctl enable nginx
-
+`systemctl enable nginx`
 
 # MariaDB
-yum install mariadb
+`yum install mariadb`
 
-systemctl start mariadb
+`systemctl start mariadb`
 
-systemctl enable mariadb
+`systemctl enable mariadb`
 
-mysqladmin -u root -p password 'yourpassword'
+`mysqladmin -u root -p password 'yourpassword'`
 
 # PHP 7
-rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
-
-yum install php72w
-
-php -v
+`rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm`
+`yum install php72w`
+`php -v`
 
 `yum install php72w-xml php72w-soap php72w-xmlrpc php72w-mbstring php72w-json php72w-gd php72w-mcrypt php72w-mysql
 
