@@ -63,6 +63,8 @@ systemctl start php-fpm
 systemctl enable php-fpm
 ```
 
+> ### **Edit nginx config**
+
 `nano /etc/nginx/nginx.conf`
 
 ```
@@ -98,6 +100,7 @@ http {
     # See http://nginx.org/en/docs/ngx_core_module.html#include
     # for more information.
     include /etc/nginx/conf.d/*.conf;
+}
 ```
 
 `nano /etc/nginx/conf.d/default`
@@ -130,7 +133,7 @@ server {
 }
 ```
 
-**Restart nginx and php-fpm**
+> ### **Restart nginx and php-fpm**
 ```
 systemctl restart nginx
 systemctl restart php-fpm
