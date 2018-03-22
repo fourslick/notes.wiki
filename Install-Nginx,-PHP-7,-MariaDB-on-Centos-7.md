@@ -129,3 +129,11 @@ server {
     }
 }
 ```
+
+**Restart nginx and php-fpm**
+```
+systemctl restart nginx
+systemctl restart php-fpm
+```
+
+that's all folks
