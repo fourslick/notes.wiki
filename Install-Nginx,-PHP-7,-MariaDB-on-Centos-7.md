@@ -36,7 +36,7 @@ yum install php72w-devel php72w-pear
 yum install php72w-pecl-apcu php72w-opcache
 ```
 
-**# configuration**
+# PHP-FPM
 
 `nano /etc/php.ini`
 
@@ -56,8 +56,6 @@ listen.group = nobody
 user = nginx
 group = nginx
 ```
-
-# PHP-FPM
 
 ```
 chown nginx:nginx /var/run/php-fpm/php-fpm.sock
