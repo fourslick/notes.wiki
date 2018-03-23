@@ -56,9 +56,13 @@ listen.group = nobody
 user = nginx
 group = nginx
 ```
-> ### **change ownership of sock**
 ```
-chown nginx:nginx /var/run/php-fpm/php-fpm.sock
+listen.owner = nginx
+listen.group = nginx
+```
+
+> ### **restart php-fpm service and enable on boot up**
+```
 systemctl start php-fpm
 systemctl enable php-fpm
 ```
