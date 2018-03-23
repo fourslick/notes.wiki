@@ -56,7 +56,7 @@ listen.group = nobody
 user = nginx
 group = nginx
 ```
-
+> ### **change ownership of sock**
 ```
 chown nginx:nginx /var/run/php-fpm/php-fpm.sock
 systemctl start php-fpm
