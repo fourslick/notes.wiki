@@ -107,11 +107,11 @@ http {
 }
 ```
 
-`nano /etc/nginx/conf.d/default`
+`nano /etc/nginx/conf.d/default.conf`
 
 ```
 server {
-    listen       80;
+    listen       80 default_server;
     server_name  localhost;
 
     # note that these lines are originally from the "location /" block
@@ -136,11 +136,11 @@ server {
     }
 }
 ```
-`nano /etc/nginx/conf.d/www.github.com`
+`nano /etc/nginx/conf.d/www.example.com.conf`
 ```
 server {
     listen       80;
-    server_name  github.com www.github.com;
+    server_name  example.com www.example.com;
 
 
     location / {
