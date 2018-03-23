@@ -1,4 +1,4 @@
-Transfers all file from directory /var/www/ to directory /var/www/ on another server
+Transfers all file from directory /var/www/ to directory /var/www/ on remote server
 ```
 local server = 172.16.1.1
 remote server = 172.16.1.2
