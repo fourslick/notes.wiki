@@ -136,6 +136,27 @@ server {
     }
 }
 ```
+`nano /etc/nginx/conf.d/www.github.com`
+```
+server {
+    listen       80;
+    server_name  github.com www.github.com;
+
+
+    location / {
+        root   /var/www/html;
+        index  index.php index.html index.htm;
+    }
+
+    location ~ \.php$ {
+        try_files $uri =404;
+        fastcgi_pass unix:/var/run/php-fpm/php-fpm.sock;
+        fastcgi_index index.php;
+        fastcgi_param SCRIPT_FILENAME /var/www/html$fastcgi_script_name;
+        include fastcgi_params;
+    }
+}
+```
 
 > ### **Restart nginx and php-fpm**
 ```
