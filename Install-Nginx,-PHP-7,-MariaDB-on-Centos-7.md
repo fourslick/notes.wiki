@@ -138,5 +138,3 @@ server {
 systemctl restart nginx
 systemctl restart php-fpm
 ```
-
-that's all folks
