@@ -6,6 +6,8 @@
 > Edit /etc/apt/sources.list
 
  `Deb file:/iso/ jessie main contrib`
+
+> update source
 ```
    apt-get update
 ```
