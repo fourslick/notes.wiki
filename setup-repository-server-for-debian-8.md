@@ -1,6 +1,10 @@
 **> Repository from directory**
 ```
  # mkdir /iso
+ # mkdir /usr/local/src/iso
+```
+> upload debian-8.6.0-amd64-DVD-1.iso to /usr/local/src/iso
+```
  # mount -o loop /usr/local/src/iso/debian-8.6.0-amd64-DVD-1.iso /iso
  
 ```
