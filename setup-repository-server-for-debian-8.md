@@ -4,6 +4,7 @@
    nano /etc/apt/sources.list
 ```
 > Edit sourcelist
+
  `Deb file:/iso/ jessie main contrib`
 ```
    apt-get update
