@@ -42,9 +42,9 @@
 **> test repository source**
 ```
 # nano /etc/apt/sources.list
+
 ```
 deb http://192.168.10.1/debian/ jessie main
-
 deb-src http://192.168.10.1/debian/ jessie main
 ```
 # apt-get update
