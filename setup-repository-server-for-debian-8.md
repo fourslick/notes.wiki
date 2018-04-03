@@ -1,4 +1,4 @@
-> Repository from directory 
+**> Repository from directory **
 ```
    mount -o loop /usr/local/src/iso/debian-8.6.0-amd64-DVD-1.iso /iso
    nano /etc/apt/sources.list
@@ -6,7 +6,7 @@
    apt-get update
 ```
 
-> SETUP SERVER REPO
+**> SETUP SERVER REPO**
 ```
 # apt-get install apache2 rsync dpkg-dev
 # mkdir /repo
@@ -29,7 +29,7 @@
 # mv Source.gz /repo/dists/jessie/main/source/
 # ln -s /repo /var/www/html/debian
 ```
-test repository source
+**> test repository source**
 ```
 # nano /etc/apt/sources.list
 deb http://server/debian/ jessie main
