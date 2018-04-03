@@ -40,8 +40,7 @@
 # ln -s /repo /var/www/html/debian
 ```
 **> test repository source**
-```
-# nano /etc/apt/sources.list
+`# nano /etc/apt/sources.list`
 
 ```
 deb http://192.168.10.1/debian/ jessie main
