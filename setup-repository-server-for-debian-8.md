@@ -1,0 +1,31 @@
+Repository from directory 
+   mount -o loop /usr/local/src/iso/debian-8.6.0-amd64-DVD-1.iso /iso
+   nano /etc/apt/sources.list
+    Deb file:/iso/ jessie main contrib
+   apt-get update
+
+SETUP SERVER REPO
+# apt-get install apache2 rsync dpkg-dev
+# mkdir /repo
+# mkdir /media/dvd1
+# mkdir /media/dvd2
+# mkdir /media/dvd3 
+# mkdir -p /repo/pool/
+# mkdir -p /repo/dists/jessie/main/binary-amd64/
+# mkdir -p /repo/dists/jessie/main/source/
+# mount -o loop debian-8.0.0-amd64-DVD-1.iso /media/dvd1 
+# mount -o loop debian-8.0.0-amd64-DVD-2.iso /media/dvd2
+# mount -o loop debian-8.0.0-amd64-DVD-3.iso /media/dvd3
+# rsync -avH /media/dvd1/pool  /repo/pool 
+# rsync -avH /media/dvd2/pool  /repo/pool 
+# rsync -avH /media/dvd3/pool  /repo/pool 
+# cd /repo/ 
+# dpkg-scanpackages . /dev/null | gzip -9c > Packages.gz
+# dpkg-scansource . /dev/null | gzip -9c > Sources.gz
+#mv Packages.gz /repo/dists/jessie/main/binary-amd64/
+#mv Source.gz /repo/dists/jessie/main/source/
+# ln -s /repo /var/www/html/debian
+
+# nano /etc/apt/sources.list
+deb http://server/debian/ jessie main
+deb-src http://server/debian/ jessie main
