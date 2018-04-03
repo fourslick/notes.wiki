@@ -7,6 +7,7 @@
 ```
 
 > SETUP SERVER REPO
+```
 # apt-get install apache2 rsync dpkg-dev
 # mkdir /repo
 # mkdir /media/dvd1
@@ -24,10 +25,13 @@
 # cd /repo/ 
 # dpkg-scanpackages . /dev/null | gzip -9c > Packages.gz
 # dpkg-scansource . /dev/null | gzip -9c > Sources.gz
-#mv Packages.gz /repo/dists/jessie/main/binary-amd64/
-#mv Source.gz /repo/dists/jessie/main/source/
+# mv Packages.gz /repo/dists/jessie/main/binary-amd64/
+# mv Source.gz /repo/dists/jessie/main/source/
 # ln -s /repo /var/www/html/debian
-
+```
+test repository source
+```
 # nano /etc/apt/sources.list
 deb http://server/debian/ jessie main
 deb-src http://server/debian/ jessie main
+```
