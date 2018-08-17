@@ -6,14 +6,14 @@
     "lastname":"rossi",
     "email":"rossi@vr46.com",
     "location":"italia",
-    "number":"46",
+    "number":"46"
   },
   {
     "firstname":"marc",
     "lastname":"marquez",
     "email":"marquez@mm93.com",
     "location":"spain",
-    "number":"93",
+    "number":"93"
   },
   {
     "firstname":"jorge",
