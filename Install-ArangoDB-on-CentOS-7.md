@@ -119,4 +119,20 @@ Installed:
 
 Complete!
 [root@ve1545 yum.repos.d]#
+[root@ve1545 yum.repos.d]# arango-secure-installation
+2018-08-19T05:45:25Z [21676] WARNING {memory} environment variable GLIBCXX_FORCE_NEW' is not set. it is recommended to set it to some value to avoid unnecessary memory pooling in glibc++
+2018-08-19T05:45:25Z [21676] WARNING {memory} execute 'export GLIBCXX_FORCE_NEW=1'
+2018-08-19T05:45:25Z [21676] WARNING {memory} maximum number of memory mappings per process is 65530, which seems too low. it is recommended to set it to at least 512000
+2018-08-19T05:45:25Z [21676] WARNING {memory} execute 'sudo sysctl -w "vm.max_map_count=512000"'
+2018-08-19T05:45:25Z [21676] WARNING {memory} /sys/kernel/mm/transparent_hugepage/enabled is set to 'always'. It is recommended to set it to a value of 'never' or 'madvise'
+2018-08-19T05:45:25Z [21676] WARNING {memory} /sys/kernel/mm/transparent_hugepage/defrag is set to 'always'. It is recommended to set it to a value of 'never' or 'madvise'
+2018-08-19T05:45:25Z [21676] WARNING {memory} execute 'sudo bash -c "echo madvise > /sys/kernel/mm/transparent_hugepage/enabled"'
+2018-08-19T05:45:25Z [21676] WARNING {memory} execute 'sudo bash -c "echo madvise > /sys/kernel/mm/transparent_hugepage/defrag"'
+Please enter password for root user:
+Repeat password:
+2018-08-19T05:45:36Z [21676] INFO {syscall} file-descriptors (nofiles) hard limit is 8192, soft limit is 8192
+2018-08-19T05:45:37Z [21676] INFO Password changed.
+2018-08-19T05:45:37Z [21676] INFO {startup} Server will now shutdown due to upgrade, database init or admin restoration.
+[root@ve1545 yum.repos.d]# systemctl start arangodb3.service
+[root@ve1545 yum.repos.d]# systemctl enable arangodb3.service
 ```
