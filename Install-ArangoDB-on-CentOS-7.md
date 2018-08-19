@@ -135,4 +135,11 @@ Repeat password:
 2018-08-19T05:45:37Z [21676] INFO {startup} Server will now shutdown due to upgrade, database init or admin restoration.
 [root@ve1545 yum.repos.d]# systemctl start arangodb3.service
 [root@ve1545 yum.repos.d]# systemctl enable arangodb3.service
+[root@ve1545 yum.repos.d]# export GLIBCXX_FORCE_NEW=1
+[root@ve1545 yum.repos.d]# sysctl -w "vm.max_map_count=512000"
+vm.max_map_count = 512000
+[root@ve1545 yum.repos.d]# bash -c "echo madvise > /sys/kernel/mm/transparent_hugepage/enabled"                                                                                    
+[root@ve1545 yum.repos.d]# bash -c "echo madvise > /sys/kernel/mm/transparent_hugepage/defrag"
+[root@ve1545 yum.repos.d]#
+
 ```
