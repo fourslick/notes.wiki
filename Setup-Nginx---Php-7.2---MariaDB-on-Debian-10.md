@@ -6,7 +6,7 @@ echo "deb https://packages.sury.org/php/ $(lsb_release -sc) main" | tee
 echo "deb https://packages.sury.org/php/ $(lsb_release -sc) main" | tee /etc/apt/sources.list.d/php.list
 apt-get update
 ```
-
+# Php 7.2
 ```
 apt-get install php7.2-cli
 apt-get install php7.2-cgi
@@ -18,16 +18,16 @@ apt-get install php7.2-zip
 apt-get install php7.2-xml
 apt-get install php7.2-gd
 ```
-
+# MariaDB
 ```
 apt-get install mariadb-server
 apt-get install mariadb-client
 ```
-
+# Nginx
 ```
 apt-get install nginx
 ```
-
+# Tools
 ```
 apt-get install curl
 apt-get install unzip
