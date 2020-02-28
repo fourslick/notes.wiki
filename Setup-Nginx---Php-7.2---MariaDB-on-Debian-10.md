@@ -1,9 +1,13 @@
+```
 apt-get update
 apt-get install apt-transport-https lsb-release ca-certificates
 wget -O /etc/apt/trusted.gpg.d/php.gpg https://packages.sury.org/php/apt.gpg
 echo "deb https://packages.sury.org/php/ $(lsb_release -sc) main" | tee
 echo "deb https://packages.sury.org/php/ $(lsb_release -sc) main" | tee /etc/apt/sources.list.d/php.list
 apt-get update
+```
+
+```
 apt-get install php7.2-cli
 apt-get install php7.2-cgi
 apt-get install php7.2-fpm
@@ -13,10 +17,19 @@ apt-get install php7.2-mysql
 apt-get install php7.2-zip
 apt-get install php7.2-xml
 apt-get install php7.2-gd
-apt-get install mariadb-server
+```
+
+```
 apt-get install mariadb-server
 apt-get install mariadb-client
+```
+
+```
 apt-get install nginx
+```
+
+```
 apt-get install curl
 apt-get install unzip
 apt-get install net-tools
+```
