@@ -1,6 +1,7 @@
 **server**
 apt-get update
-apt-get install nfs-kernel-server
+
+> apt-get install nfs-kernel-server
 mkdir /public
 mkdir /private
 chmod -R 755 /public
