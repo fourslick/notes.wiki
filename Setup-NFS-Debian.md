@@ -1,18 +1,19 @@
 **> SERVER**
 ```
-apt-get update
-```
-> apt-get install nfs-kernel-server
-mkdir /public
-mkdir /private
-chmod -R 755 /public
-chmod -R 777 /private
-nano /etc/exports
+# apt-get update
+#apt-get install nfs-kernel-server
+#mkdir /public
+#mkdir /private
+#chmod -R 755 /public
+#chmod -R 777 /private
+#nano /etc/exports
 /public *(ro,sync,no_subtree_check)
 /private 192.168.1.64(rw,sync,no_subtree_check)
-exportfs -arvf
-systemctl start nfs-kernel-server
-systemctl enable nfs-kernel-server
+#exportfs -arvf
+#systemctl start nfs-kernel-server
+#systemctl enable nfs-kernel-server
+```
+
 
 **client**
 apt-get update
