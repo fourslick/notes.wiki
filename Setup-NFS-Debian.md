@@ -1,5 +1,5 @@
 **> SERVER**
-`XXX`
+
 ```
 #apt-get update
 #apt-get install nfs-kernel-server
