@@ -7,9 +7,12 @@
 
 ### **`# yum-config-manager --enable remi-php72`**
 ### **`# yum install php php-fpm php-curl -y`**
-### **`# yum -y install php-opcache php-pecl-apcu php-cli php-pear php-pdo php-mysqlnd php-pgsql php-pecl-mongodb php-pecl-redis php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml `**
+```# yum -y install php-opcache php-pecl-apcu php-cli php-pear php-pdo php-mysqlnd php-pgsql php-pecl-mongodb php-pecl-redis php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml ```
 
-### **`semanage port -a -t mysqld_port_t -p tcp 33306`**
+
+```
+semanage port -a -t mysqld_port_t -p tcp 33306
+```
 
 ```
 ---------------------- FIREWALL ------------------------
