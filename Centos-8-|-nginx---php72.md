@@ -11,6 +11,7 @@
 
 
 ```
+---------------------- SEMANAGE ------------------------
 # semanage port -a -t mysqld_port_t -p tcp 33306
 ```
 
