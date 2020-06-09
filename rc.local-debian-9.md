@@ -18,7 +18,7 @@ SysVStartPriority=99
 WantedBy=multi-user.target
 ```
 
-# nano /etc/rc.local
+### **`# nano /etc/rc.local`**
 
 ```
 #!/bin/sh -e
@@ -38,10 +38,10 @@ exit 0
 ```
 
 
-# chmod +x /etc/rc.local
+### **`# chmod +x /etc/rc.local`**
 
-# systemctl enable rc-local
+### **`# systemctl enable rc-local`**
 
-# systemctl start rc-local.service
+### **`# systemctl start rc-local.service`**
 
-# systemctl status rc-local.service
+### **`# systemctl status rc-local.service`**
