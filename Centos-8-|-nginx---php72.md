@@ -11,25 +11,25 @@
 
 
 ```
-semanage port -a -t mysqld_port_t -p tcp 33306
+# semanage port -a -t mysqld_port_t -p tcp 33306
 ```
 
 ```
 ---------------------- FIREWALL ------------------------
-firewall-cmd --list-all
-firewall-cmd --state
-firewall-cmd --get-active-zones
-firewall-cmd --zone=public --add-service=http
-firewall-cmd --zone=public --add-service=https
-firewall-cmd --zone=public --permanent --add-service=http
-firewall-cmd --zone=public --permanent --add-service=https
-firewall-cmd --reload
+# firewall-cmd --list-all
+# firewall-cmd --state
+# firewall-cmd --get-active-zones
+# firewall-cmd --zone=public --add-service=http
+# firewall-cmd --zone=public --add-service=https
+# firewall-cmd --zone=public --permanent --add-service=http
+# firewall-cmd --zone=public --permanent --add-service=https
+# firewall-cmd --reload
 
 
-firewall-cmd --list-all
-firewall-cmd --state
-firewall-cmd --get-active-zones
-firewall-cmd --zone=public --add-service=mysql
-firewall-cmd --zone=public --permanent --add-service=mysql
-firewall-cmd --reload
+# firewall-cmd --list-all
+# firewall-cmd --state
+# firewall-cmd --get-active-zones
+# firewall-cmd --zone=public --add-service=mysql
+# firewall-cmd --zone=public --permanent --add-service=mysql
+# firewall-cmd --reload
 ```
