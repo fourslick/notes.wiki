@@ -8,3 +8,25 @@
 ### **`# yum-config-manager --enable remi-php72`**
 ### **`# yum install php php-fpm php-curl -y`**
 ### **`# yum -y install php-opcache php-pecl-apcu php-cli php-pear php-pdo php-mysqlnd php-pgsql php-pecl-mongodb php-pecl-redis php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml `**
+
+### **`semanage port -a -t mysqld_port_t -p tcp 33306`**
+
+```
+---------------------- FIREWALL ------------------------
+firewall-cmd --list-all
+firewall-cmd --state
+firewall-cmd --get-active-zones
+firewall-cmd --zone=public --add-service=http
+firewall-cmd --zone=public --add-service=https
+firewall-cmd --zone=public --permanent --add-service=http
+firewall-cmd --zone=public --permanent --add-service=https
+firewall-cmd --reload
+
+
+firewall-cmd --list-all
+firewall-cmd --state
+firewall-cmd --get-active-zones
+firewall-cmd --zone=public --add-service=mysql
+firewall-cmd --zone=public --permanent --add-service=mysql
+firewall-cmd --reload
+```
