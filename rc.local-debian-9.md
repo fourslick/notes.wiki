@@ -1,5 +1,5 @@
 
-`# nano /etc/systemd/system/rc-local.service`
+**`# nano /etc/systemd/system/rc-local.service`**
 
 ```
 [Unit]
