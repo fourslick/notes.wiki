@@ -1,5 +1,8 @@
+```
 # nano /etc/systemd/system/rc-local.service
+```
 
+```
 [Unit]
 Description=/etc/rc.local
 ConditionPathExists=/etc/rc.local
@@ -17,6 +20,7 @@ WantedBy=multi-user.target
 
 # nano /etc/rc.local
 
+```
 #!/bin/sh -e
 #
 # rc.local
@@ -31,11 +35,20 @@ WantedBy=multi-user.target
 # By default this script does nothing.
 
 exit 0
+```
 
+```
 # chmod +x /etc/rc.local
+```
 
+```
 # systemctl enable rc-local
+```
 
+```
 # systemctl start rc-local.service
+```
 
+```
 # systemctl status rc-local.service
+```
