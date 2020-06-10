@@ -31,6 +31,7 @@
 2020-06-10T07:59:18.677934Z 1 [Note] A temporary password is generated for root@localhost: udHe110_IiuI
 [root@li2006-97 ~]# historymysql -u root -p
 
-```
 SET GLOBAL validate_password_policy=LOW;
 mysql_secure_installation
+
+```
