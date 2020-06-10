@@ -33,21 +33,32 @@ nologfd
 ms-dns 8.8.8.8
 ms-dns 8.8.4.4
 ```
-nano /etc/pptpd.conf
+```
+#nano /etc/pptpd.conf
+```
 ```
 option /etc/ppp/options.pptpd
 logwtmp
 localip 10.0.10.1
 remoteip 10.0.10.2-254
 ```
-echo net.ipv4.ip_forward = 1 >> /etc/sysctl.conf
-sysctl -p
-nano /etc/ppp/chap-secrets
+```
+# echo net.ipv4.ip_forward = 1 >> /etc/sysctl.conf
+```
+```
+# sysctl -p
+```
+```
+# nano /etc/ppp/chap-secrets
+```
 ```
 # Secrets for authentication using CHAP
 # client        server  secret                  IP addresses
 yourusername       *       yourpassword       *
 ```
-systemctl enable pptpd
-systemctl start pptpd
-
+```
+# systemctl enable pptpd
+```
+```
+# systemctl start pptpd
+```
