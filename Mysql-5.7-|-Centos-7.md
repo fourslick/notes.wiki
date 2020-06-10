@@ -1,6 +1,4 @@
-[root@li2006-97 ~]# grep 'temporary password' /var/log/mysqld.log
-2020-06-10T07:59:18.677934Z 1 [Note] A temporary password is generated for root@localhost: udHe110_IiuI
-[root@li2006-97 ~]# history
+```
     1  nano /etc/selinux/config
     2  systemctl stop firewalld
     3  systemctl disable firewalld
@@ -29,7 +27,10 @@
    26  yum install mysql-server
    27  systemctl start mysqld
    28  systemctl enable mysqld
-   29  grep 'temporary password' /var/log/mysqld.log
-mysql -u root -p
+   29  grep 'temporary password' /var/log/mysqld.log[root@li2006-97 ~]# grep 'temporary password' /var/log/mysqld.log
+2020-06-10T07:59:18.677934Z 1 [Note] A temporary password is generated for root@localhost: udHe110_IiuI
+[root@li2006-97 ~]# historymysql -u root -p
+
+```
 SET GLOBAL validate_password_policy=LOW;
 mysql_secure_installation
