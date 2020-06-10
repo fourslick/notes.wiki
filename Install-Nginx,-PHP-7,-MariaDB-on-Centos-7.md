@@ -21,7 +21,7 @@ mysqladmin -u root -p password 'yourpassword
 
 # Memcached
 ```
-yum install memcached
+yum install -y memcached
 nano /etc/sysconfig/memcached
 ```
 
