@@ -1,11 +1,8 @@
 ```
-yum install pptp
+yum install -y pptp
 ```
 ```
-yum intall pptp-linux
-```
-```
-yum install pptp-setup
+yum install -y pptp-setup
 ```
 ```
 pptpsetup --create attaqwavpn --server 172.104.161.119 --username server5 --password server5 --encrypt
