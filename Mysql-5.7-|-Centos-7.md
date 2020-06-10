@@ -30,3 +30,6 @@
    27  systemctl start mysqld
    28  systemctl enable mysqld
    29  grep 'temporary password' /var/log/mysqld.log
+mysql -u root -p
+SET GLOBAL validate_password_policy=LOW;
+mysql_secure_installation
