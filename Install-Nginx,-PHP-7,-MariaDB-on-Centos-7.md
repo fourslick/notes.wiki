@@ -12,7 +12,7 @@ systemctl enable nginx
 
 # MariaDB
 ```
-yum install mariadb
+yum install mariadb-server
 systemctl start mariadb
 systemctl enable mariadb
 mysqladmin -u root -p password 'yourpassword
