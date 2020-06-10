@@ -60,10 +60,6 @@ find and replace :
 listen = /var/run/php-fpm/php-fpm.sock
 ```
 ```
-listen.owner = nobody
-listen.group = nobody
-```
-```
 user = nginx
 group = nginx
 ```
