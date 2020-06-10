@@ -114,59 +114,27 @@ http {
 }
 ```
 
-`nano /etc/nginx/conf.d/default.conf`
+`nano /etc/nginx/conf.d/servermonitor.conf`
 
 ```
-server {
-    listen       80 default_server;
-    server_name  localhost;
+    server {
+        listen       80;
+        server_name  servermonitor.sekolahattaqwa.sch.id;
+        root         /var/www/html/servermonitor;
+        index index.php index.html index.htm;
 
-    # note that these lines are originally from the "location /" block
-    root   /usr/share/nginx/html;
-    index index.php index.html index.htm;
+        location / {
 
-    location / {
-        try_files $uri $uri/ =404;
-    }
-    error_page 404 /404.html;
-    error_page 500 502 503 504 /50x.html;
-    location = /50x.html {
-        root /usr/share/nginx/html;
-    }
+        }
 
-    location ~ \.php$ {
-        try_files $uri =404;
-        fastcgi_pass unix:/var/run/php-fpm/php-fpm.sock;
-        fastcgi_index index.php;
-        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
-        include fastcgi_params;
-    }
-}
-```
-`nano /etc/nginx/conf.d/www.example.com.conf`
-```
-server {
-    listen       80;
-    server_name  example.com www.example.com;
+        location ~ \.php$ {
+            try_files $uri =404;
+            fastcgi_pass unix:/var/run/php-fpm/php-fpm.sock;
+            fastcgi_index index.php;
+            fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+            include fastcgi_params;
+        }
 
-
-    location / {
-        root   /var/www/html;
-        index  index.php index.html index.htm;
     }
 
-    location ~ \.php$ {
-        try_files $uri =404;
-        fastcgi_pass unix:/var/run/php-fpm/php-fpm.sock;
-        fastcgi_index index.php;
-        fastcgi_param SCRIPT_FILENAME /var/www/html$fastcgi_script_name;
-        include fastcgi_params;
-    }
-}
-```
-
-> ### **Restart nginx and php-fpm**
-```
-systemctl restart nginx
-systemctl restart php-fpm
 ```
