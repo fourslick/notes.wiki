@@ -33,3 +33,6 @@ remotename attaqwavpn
 ipparam attaqwavpn
 require-mppe-128
 ```
+```
+/usr/sbin/pppd call attaqwavpn
+```
