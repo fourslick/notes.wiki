@@ -18,7 +18,7 @@ cat /etc/ppp/chap-secrets
 # client        server  secret                  IP addresses
 
 # added by pptpsetup for attaqwavpn
-server5 attaqwavpn server5 *
+yourusername attaqwavpn yourpassword *
 ```
 
 ```
@@ -31,7 +31,7 @@ lock
 noauth
 nobsdcomp
 nodeflate
-name server5
+name yourusername
 remotename attaqwavpn
 ipparam attaqwavpn
 require-mppe-128
