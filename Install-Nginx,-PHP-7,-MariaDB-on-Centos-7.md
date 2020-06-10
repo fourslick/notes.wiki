@@ -37,11 +37,14 @@ OPTIONS=””
 systemctl enable memcached
 systemctl start memcached
 ```
-# PHP 7
+# PHP 7.2
 ```
-rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
-yum install php72w`
-php -v
+yum install -y http://rpms.remirepo.net/enterprise/remi-release-7.rpm
+yum-config-manager --enable remi-php72
+yum update
+yum search php72 | egrep 'fpm|gd|mysql|memcache'
+yum install -y php php-fpm php-curl
+yum install -y php-opcache php-pecl-apcu php-cli php-pear php-pdo php-mysqlnd php-pgsql php-pecl-mongodb php-pecl-redis php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml
 ```
 ```
 yum install php72w-xml php72w-soap php72w-xmlrpc php72w-mbstring php72w-json 
