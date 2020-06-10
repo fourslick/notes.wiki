@@ -6,7 +6,7 @@ yum install -y yum-utils
 
 # Nginx
 ```
-yum install nginx
+yum install -y nginx
 systemctl start nginx
 systemctl enable nginx
 ```
