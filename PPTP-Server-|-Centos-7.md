@@ -32,6 +32,7 @@ novjccomp
 nologfd
 ms-dns 8.8.8.8
 ms-dns 8.8.4.4
+
 ```
 ```
 #nano /etc/pptpd.conf
@@ -39,8 +40,9 @@ ms-dns 8.8.4.4
 ```
 option /etc/ppp/options.pptpd
 logwtmp
-localip 10.0.10.1
-remoteip 10.0.10.2-254
+localip 10.0.0.1
+remoteip 10.0.0.101-200
+
 ```
 ```
 # echo net.ipv4.ip_forward = 1 >> /etc/sysctl.conf
