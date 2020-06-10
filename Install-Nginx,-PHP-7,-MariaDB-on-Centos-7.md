@@ -1,7 +1,7 @@
 ```
 yum update
-yum install epel-release
-yum install yum-utils
+yum install -y epel-release
+yum install -y yum-utils
 ```
 
 # Nginx
