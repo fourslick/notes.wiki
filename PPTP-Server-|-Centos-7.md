@@ -1,10 +1,10 @@
 
-yum -y install ppp pptpd net-tools
-mv /etc/pptpd.conf /etc/pptpd.conf.ori
-mv /etc/ppp/options.pptpd /etc/ppp/options.pptpd.ori
-mv /etc/pptpd.conf /etc/pptpd.conf.ori
-mv /etc/ppp/options.pptpd /etc/ppp/options.pptpd.ori
-nano /etc/ppp/options.pptpd
+# yum -y install ppp pptpd net-tools
+# mv /etc/pptpd.conf /etc/pptpd.conf.ori
+# mv /etc/ppp/options.pptpd /etc/ppp/options.pptpd.ori
+# mv /etc/pptpd.conf /etc/pptpd.conf.ori
+# mv /etc/ppp/options.pptpd /etc/ppp/options.pptpd.ori
+# nano /etc/ppp/options.pptpd
 ```
 name pptpd
 refuse-pap
