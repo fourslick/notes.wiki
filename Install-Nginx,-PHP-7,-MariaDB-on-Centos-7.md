@@ -18,6 +18,25 @@ systemctl enable mariadb
 mysqladmin -u root -p password 'yourpassword
 ```
 
+# Memcached
+```
+yum install memcached
+nano /etc/sysconfig/memcached
+```
+
+```
+PORT=”1337″
+USER=”memcached”
+MAXCONN=”2000″
+CACHESIZE=”4096″
+OPTIONS=””
+
+```
+
+```
+systemctl enable memcached
+systemctl start memcached
+```
 # PHP 7
 ```
 rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
