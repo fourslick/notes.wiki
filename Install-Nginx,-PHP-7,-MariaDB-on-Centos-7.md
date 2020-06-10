@@ -46,17 +46,6 @@ yum search php72 | egrep 'fpm|gd|mysql|memcache'
 yum install -y php php-fpm php-curl
 yum install -y php-opcache php-pecl-apcu php-cli php-pear php-pdo php-mysqlnd php-pgsql php-pecl-mongodb php-pecl-redis php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml
 ```
-```
-yum install php72w-xml php72w-soap php72w-xmlrpc php72w-mbstring php72w-json 
-yum install php72w-gd 
-yum install php72w-mcrypt 
-yum install php72w-mysql`
-yum install php72w-intl php72w-tidy
-yum install php72w-pecl-redis
-yum install php72w-fpm
-yum install php72w-devel php72w-pear
-yum install php72w-pecl-apcu php72w-opcache
-```
 
 # PHP-FPM
 
