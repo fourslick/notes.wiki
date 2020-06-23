@@ -36,3 +36,30 @@ require-mppe-128
 ```
 /usr/sbin/pppd call attaqwavpn
 ```
+
+```
+cat > /usr/local/bin/connect-vpn.sh << "EOF"
+#!/bin/bash
+while true; do
+        HOST="10.0.0.1"
+
+        DATE=`date`
+        PINGRES=`ping -c 2 $HOST`
+        PLOSS=`echo $PINGRES : | grep -oP '\d+(?=% packet loss)'`
+        echo "$DATE : Loss Result : $PLOSS"
+
+        if [ "100" -eq "$PLOSS" ];
+        then
+                echo "$DATE"
+                echo "Try Connecting To VPN server"
+                /usr/sbin/pppd call nhvpn
+        else
+                echo "$DATE : Already Connected To : $HOST"
+        fi
+
+        sleep 1;
+done
+EOF
+
+chmod 755 /usr/local/bin/connect-vpn.sh
+```
