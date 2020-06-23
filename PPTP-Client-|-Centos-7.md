@@ -5,7 +5,7 @@ yum install -y pptp
 yum install -y pptp-setup
 ```
 ```
-pptpsetup --create vpn --server 172.104.161.119 --username server5 --password server5 --encrypt
+pptpsetup --create attaqwavpn --server 172.104.161.119 --username server5 --password server5 --encrypt
 ```
 ```
 cat /etc/ppp/chap-secrets
@@ -52,7 +52,7 @@ while true; do
         then
                 echo "$DATE"
                 echo "Try Connecting To VPN server"
-                /usr/sbin/pppd call vpn
+                /usr/sbin/pppd call attaqwavpn
         else
                 echo "$DATE : Already Connected To : $HOST"
         fi
