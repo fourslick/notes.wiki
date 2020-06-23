@@ -11,8 +11,17 @@ systemctl start nginx
 systemctl enable nginx
 ```
 
+# MYSQL CLIENT
+```
+yum install wget
+wget https://dev.mysql.com/get/mysql57-community-release-el7-9.noarch.rpm
+md5sum mysql57-community-release-el7-9.noarch.rpm
+rpm -ivh mysql57-community-release-el7-9.noarch.rpm
+yum install mysql
+```
 # MariaDB
 ```
+
 yum install mariadb-server
 systemctl start mariadb
 systemctl enable mariadb
