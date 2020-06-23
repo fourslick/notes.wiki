@@ -62,4 +62,6 @@ done
 EOF
 
 chmod 755 /usr/local/bin/connect-vpn.sh
+echo "/usr/local/bin/connect-vpn.sh" >> /etc/rc.local
+chmod 755 /etc/rc.d/rc.local
 ```
