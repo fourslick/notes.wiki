@@ -25,6 +25,14 @@ cd nagios-plugins-release-2.2.1
 ./configure
 make
 make install
+
+wget http://downloads.sourceforge.net/project/nagios/nrpe-2.x/nrpe-2.15/nrpe-2.15.tar.gz
+tar zxvf nrpe-2.15.tar.gz
+cd nrpe-2.15
+./configure --enable-command-args --with-nagios-user=nagios --with-nagios-group=nagios
+make all
+make install
+
 systemctl start nagios
 systemctl enable nagios
 ```
