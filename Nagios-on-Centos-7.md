@@ -25,5 +25,6 @@ cd nagios-plugins-release-2.2.1
 ./configure
 make
 make install
-
+systemctl start nagios
+systemctl enable nagios
 ```
