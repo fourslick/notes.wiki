@@ -12,4 +12,18 @@ make install
 make install-daemoninit
 make install-config
 make install-commandmode
+htpasswd -c /usr/local/nagios/etc/htpasswd.users nagiosadmin
+
+
+
+Install Nagios Plugins
+yum install gcc glibc glibc-common make gettext automake autoconf wget openssl-devel net-snmp net-snmp-utils epel-release perl-Net-SNMP
+wget --no-check-certificate -O nagios-plugins.tar.gz https://github.com/nagios-plugins/nagios-plugins/archive/release-2.2.1.tar.gz
+tar zxvf nagios-plugins.tar.gz
+cd nagios-plugins-release-2.2.1
+./tools/setup
+./configure
+make
+make install
+
 ```
