@@ -38,6 +38,10 @@ cd nrpe-2.15
 make all
 make install
 ```
+```
+check client nrpe service
+/usr/local/nagios/libexec/check_nrpe -H 10.0.0.2
+````
 
 # Client Side 
 ```
