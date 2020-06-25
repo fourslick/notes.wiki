@@ -11,3 +11,15 @@ systemctl enable zabbix-server
 
 chmod -R 777 /var/lib/php/
 ```
+# php.ini
+```
+upload_max_filesize = 16M
+max_execution_time = 300
+max_input_time = 300
+date.timezone = Asia/Jakarta
+```
+
+# browse
+```
+http://servermonitor.sekolahnurulhikmah.sch.id/zabbix/setup.php
+```
