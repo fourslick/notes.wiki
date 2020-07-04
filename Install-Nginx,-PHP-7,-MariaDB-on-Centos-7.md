@@ -1,5 +1,5 @@
 ```
-yum update -y
+yum update
 yum install -y epel-release
 yum install -y yum-utils
 ```
@@ -54,7 +54,7 @@ yum-config-manager --enable remi-php72
 yum update
 yum search php72 | egrep 'fpm|gd|mysql|memcache'
 yum install -y php php-fpm php-curl
-yum install -y php-opcache php-pecl-apcu php-cli php-pear php-pdo php-mysqlnd php-pgsql php-pecl-mongodb php-pecl-redis php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml
+yum install -y php-opcache php-pecl-apcu php-cli php-pear php-pdo php-mysqlnd php-pgsql php-pecl-mysql php-pecl-mongodb php-pecl-redis php-pecl-memcache php-pecl-memcached php-gd php-mbstring php-mcrypt php-xml php-bcmath
 ```
 
 # PHP-FPM
