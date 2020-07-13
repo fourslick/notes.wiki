@@ -5,4 +5,9 @@ sudo apt update
 sudo apt -y install zabbix-server-mysql zabbix-frontend-php zabbix-agent
 
 zcat /usr/share/doc/zabbix-server-mysql*/create.sql.gz | mysql -uzabbix -p zabbix
+
+/etc/zabbix/zabbix_server.conf
+DBUser=zabbix
+DBPassword=StrongDBP@ss3rD
+
 ```
