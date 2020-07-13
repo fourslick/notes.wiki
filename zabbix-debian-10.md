@@ -4,6 +4,9 @@ sudo dpkg -i zabbix-release_4.0-3+buster_all.deb
 sudo apt update
 sudo apt -y install zabbix-server-mysql zabbix-frontend-php zabbix-agent
 
+
+create database zabbix character set utf8 collate utf8_bin;
+grant all privileges on zabbix.* to 'zabbix'@'localhost' identified by 'zabbix';
 zcat /usr/share/doc/zabbix-server-mysql*/create.sql.gz | mysql -uzabbix -p zabbix
 
 /etc/zabbix/zabbix_server.conf
