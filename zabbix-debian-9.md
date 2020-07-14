@@ -22,6 +22,7 @@ DBPassword=zabbix
 
 ```
 nano /etc/nginx/sites-available/default
+        location /zabbix {
                 alias /usr/share/zabbix;
                 index index.php;
 
@@ -34,4 +35,5 @@ nano /etc/nginx/sites-available/default
                     include fastcgi_params;
                 }
         }
+
 ```
