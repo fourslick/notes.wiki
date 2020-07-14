@@ -11,10 +11,27 @@ MariaDB [(none)]> grant all privileges on zabbix.* to 'zabbix'@'localhost' ident
 MariaDB [(none)]> flush privileges;
 
 zcat /usr/share/doc/zabbix-server-mysql/create.sql.gz | mysql -uzabbix -p zabbix
+```
 
+```
 nano /etc/zabbix/zabbix_server.conf
 DBHost=localhost
 DBUser=zabbix
 DBPassword=zabbix
+```
 
+```
+nano /etc/nginx/sites-available/default
+                alias /usr/share/zabbix;
+                index index.php;
+
+                location ~ \.php$ {
+                    try_files $uri =404;
+                    fastcgi_pass unix:/run/php/php7.2-fpm.sock;
+                    index index.php;
+                    fastcgi_index index.php;
+                    fastcgi_param SCRIPT_FILENAME $request_filename;
+                    include fastcgi_params;
+                }
+        }
 ```
