@@ -14,7 +14,7 @@ zcat /usr/share/doc/zabbix-server-mysql/create.sql.gz | mysql -uzabbix -p zabbix
 ```
 
 ```
-**nano /etc/zabbix/zabbix_server.conf**
+nano /etc/zabbix/zabbix_server.conf
 
 DBHost=localhost
 DBUser=zabbix
@@ -22,7 +22,7 @@ DBPassword=zabbix
 ```
 
 ```
-**nano /etc/nginx/sites-available/default**
+nano /etc/nginx/sites-available/default
 
         location /zabbix {
                 alias /usr/share/zabbix;
