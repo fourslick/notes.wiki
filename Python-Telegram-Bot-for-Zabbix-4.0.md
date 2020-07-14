@@ -5,6 +5,8 @@ pip install --upgrade pip
 pip install pyTelegramBotAPI
 pip install pyopenssl ndg-httpsclient pyasn1
 pip install -U requests
+
+alternative install :
 git clone https://github.com/eternnoir/pyTelegramBotAPI.git
 cd pyTelegramBotAPI
 python setup.py install
