@@ -1,4 +1,8 @@
 ```
+apt-get install -y fcgiwrap
+systemctl enable fcgiwrap.socket
+systemctl start fcgiwrap.socket
+
 apt install -y build-essential autoconf gcc libc6 make wget unzip libgd-dev
 wget https://github.com/NagiosEnterprises/nagioscore/archive/nagios-4.4.2.tar.gz
 tar zxvf nagios-4.4.2.tar.gz
