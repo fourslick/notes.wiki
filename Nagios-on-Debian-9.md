@@ -23,3 +23,31 @@ cd nagios-plugins-release-2.2.1
 make 
 make install
 ```
+
+```
+  location /nagios {
+            alias /usr/local/nagios/share;
+            allow all;
+
+    auth_basic "Private";
+    auth_basic_user_file /usr/local/nagios/etc/htpasswd.users;
+
+        location ~ \.php$ {
+            include snippets/fastcgi-php.conf;
+            fastcgi_param SCRIPT_FILENAME $request_filename;
+            fastcgi_param AUTH_USER $remote_user;
+            fastcgi_param REMOTE_USER $remote_user;
+            fastcgi_pass unix:/run/php/php7.2-fpm.sock;
+        }
+        location ~ \.cgi$ {
+            root /usr/local/nagios/sbin;
+            rewrite ^/nagios/cgi-bin/(.*)\.cgi /$1.cgi break;
+            include /etc/nginx/fastcgi_params;
+            fastcgi_param SCRIPT_FILENAME $request_filename;
+            fastcgi_param AUTH_USER $remote_user;
+            fastcgi_param REMOTE_USER $remote_user;
+            fastcgi_pass unix:/var/run/fcgiwrap.socket;
+        }
+  }
+
+```
