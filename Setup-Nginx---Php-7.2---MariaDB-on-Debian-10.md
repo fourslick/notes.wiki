@@ -17,6 +17,7 @@ apt-get install php7.2-mysql
 apt-get install php7.2-zip
 apt-get install php7.2-xml
 apt-get install php7.2-gd
+apt-get install php7.2-bcmath
 ```
 # MariaDB
 ```
