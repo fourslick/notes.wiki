@@ -12,4 +12,5 @@ We're almost there. Now we need to tell the MSBUILD to use default props in the 
 
 npm config set msvs_version 2017 --global
 npm install winax
+npm rebuild winax --runtime=electron --target=9.0.5 --disturl=https://atom.io/download/atom-shell --build-from-source
 ```
