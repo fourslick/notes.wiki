@@ -15,7 +15,7 @@ make install-config
 make install-init
 make install-commandmode
 
-apt-get install apache2-utils
+apt-get -y install apache2-utils
 htpasswd -c /usr/local/nagios/etc/htpasswd.users nagiosadmin
 
 apt install -y autoconf gcc libc6 libmcrypt-dev make libssl-dev wget bc gawk dc build-essential snmp libnet-snmp-perl gettext
