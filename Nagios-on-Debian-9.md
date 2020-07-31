@@ -57,6 +57,20 @@ make install
 
 ```
 
+
+```
+mkdir /usr/local/nagios/etc/devices
+
+nano /usr/local/nagios/etc/nagios.cfg
+
+add this configuration
+cfg_dir=/usr/local/nagios/etc/devices
+cfg_file=/usr/local/nagios/etc/objects/aliensky.cfg
+```
+
+
+
+
 ```
 #########################################################################################################
 #
