@@ -92,7 +92,7 @@ define host {
                                                             ; the value that is inherited from the generic-host template!
     notification_interval           15                      ; Resend notifications every 2 hours
     notification_options            d,u,r                   ; Only send notifications for specific host states
-    contact_groups                  parking-admins           ; Notifications get sent to the admins by default
+    contact_groups                  aliensky-admins           ; Notifications get sent to the admins by default
     register                        0                       ; DON'T REGISTER THIS DEFINITION - ITS NOT A REAL HOST, JUST A TEMPLATE!
 }
 
@@ -111,7 +111,7 @@ define contact {
 define contactgroup {
 
     contactgroup_name       aliensky-admins
-    alias                   Parking Administrators
+    alias                   Aliensky Administrators
     members                 fourslick
 }
 
