@@ -104,7 +104,7 @@ define host {
 
 define contact {
     contact_name                    fourslick
-    use parking-contact
+    use aliensky-contact
     pager                           -1001303106339
 }
 
