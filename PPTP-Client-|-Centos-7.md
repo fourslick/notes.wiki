@@ -52,6 +52,7 @@ while true; do
         then
                 echo "$DATE"
                 echo "Try Connecting To VPN server"
+                /usr/bin/pkill pppd
                 /usr/sbin/pppd call attaqwavpn
         else
                 echo "$DATE : Already Connected To : $HOST"
@@ -59,6 +60,7 @@ while true; do
 
         sleep 1;
 done
+
 EOF
 
 chmod 755 /usr/local/bin/connect-vpn.sh
